@@ -120,7 +120,7 @@ footer .sp{ flex:1; }
 <p class="sub">Chat in any of 19 languages, search the live web together, play games, make art and sounds, hear her voice, and give her jobs: reminders, schedules, topic watches, and research tasks. Add her to your server, or install her to your account and take her anywhere.</p>
 <div class="btns"><a class="btn gold" href="https://discord.com/oauth2/authorize?client_id=1561503616794099822&scope=bot+applications.commands&permissions=2184301632">➕ Add Nara to your server</a><a class="btn ghost" href="https://discord.gg/zAnc7FJmxW">Visit Nara's Nest</a></div>
 <div><span class="pill">🧠 Long-term memory</span><span class="pill">⚡ No setup, just say hi</span><span class="pill">💸 Free forever</span></div>
-<div class="statbar"><div><b>43</b><span>Servers</span></div><div><b>6,763</b><span>Members</span></div><div><b>19</b><span>Languages</span></div><div><b>54</b><span>Commands</span></div></div>
+<div class="statbar"><div><b id="stat-servers">47</b><span>Servers</span></div><div><b id="stat-members">6,918</b><span>Members</span></div><div><b>19</b><span>Languages</span></div><div><b>54</b><span>Commands</span></div></div>
 <p class="vfy">✔️ A verified Discord app</p>
 <p class="fine">Free forever. If you create a lot, optional Premium ($4.99/mo) raises your image, audio, and 3D limits.</p>
 </div>
@@ -172,6 +172,25 @@ footer .sp{ flex:1; }
         el.textContent = 'Right now, ' + d.presence_count + (d.presence_count === 1 ? ' member is' : ' members are') + ' online in the Nest, and Nara is home. Come say hi.';
       }
       if (btn && d && d.instant_invite) { btn.href = d.instant_invite; }
+    })
+    .catch(function(){ if (to) clearTimeout(to); });
+})();
+</script>
+<script>
+(function(){
+  var s = document.getElementById('stat-servers');
+  var m = document.getElementById('stat-members');
+  if (!s || !m || !window.fetch) return;
+  var ctl = window.AbortController ? new AbortController() : null;
+  var to = ctl ? setTimeout(function(){ ctl.abort(); }, 5000) : null;
+  fetch('https://nara-activity-api.nyd-nara.workers.dev/api/stats', ctl ? {signal: ctl.signal} : {})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (to) clearTimeout(to);
+      if (d && typeof d.servers === 'number' && typeof d.members === 'number') {
+        s.textContent = d.servers.toLocaleString('en-US');
+        m.textContent = d.members.toLocaleString('en-US');
+      }
     })
     .catch(function(){ if (to) clearTimeout(to); });
 })();
