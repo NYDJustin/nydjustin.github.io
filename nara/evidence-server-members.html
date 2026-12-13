@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nara: Server Members intent evidence</title>
+<style>
+  body { background:#14101f; color:#ece8f7; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin:0; padding:32px 18px 64px; line-height:1.55; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.45rem; margin: 0 0 6px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  p { margin: 10px 0; }
+  .sub { color:#b9b0d4; margin-top:0; }
+  img.shot { width: 100%; max-width: 430px; display:block; margin: 14px auto; border-radius: 12px; border:1px solid #332a52; }
+  video { width: 100%; max-width: 430px; display:block; margin: 14px auto; border-radius: 12px; border:1px solid #332a52; background:#000; }
+  a { color:#a78bfa; word-break: break-all; }
+  li { margin: 6px 0; }
+  .cap { color:#b9b0d4; font-size:.92rem; text-align:center; margin-top:-6px; }
+  .foot { color:#8d84ad; font-size: .9rem; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Server Members intent: evidence</h1>
+  <p class="sub">For the Discord privileged intent review of the app Nara.</p>
+
+  <p>When a new member joins Nara's support server, Nara's Nest, the
+  GUILD_MEMBER_ADD event starts her verification gate: she posts a question
+  for the new member in the #verify channel, the member answers in plain
+  messages, and when the member passes she grants the verified member role
+  (called Nestling). Without the member join event there is no signal that a
+  new member arrived, so the gate cannot start.</p>
+
+  <p>The recordings below are from 11 December 2026 and use the operator's own
+  second account, "Raka", joining the server as a new member.</p>
+
+  <h2>1. Joining, and the gate question</h2>
+  <p>The member joins, and at 11:26 PM Nara posts her gate question in
+  #verify: "Hi @Raka, I'm Nara, I keep this nest. Before I open the gate, one
+  tiny question so I know you're a real person: how did you find your way
+  here?"</p>
+  <video controls preload="metadata" src="evidence/gate-join.mp4"></video>
+  <p class="cap">Screen recording, 11 December 2026, 11:26 PM: joining the server and the gate question.</p>
+
+  <h2>2. Answering, and passing</h2>
+  <p>The member answers the gate questions in plain messages. At 11:38 PM
+  Nara posts the closing pass message in #verify and grants the role.</p>
+  <video controls preload="metadata" src="evidence/gate-answers.mp4"></video>
+  <p class="cap">Screen recording, 11 December 2026, 11:37 PM: answering the gate and passing.</p>
+
+  <img class="shot" src="evidence/gate-pass-still.jpg" alt="The member's view of the server after passing: the full channel list, which is only visible to verified members.">
+  <p class="cap">After passing: the member can now see the server's channels. Before passing, only the welcome, rules and verify channels are visible.</p>
+
+  <h2>Original messages</h2>
+  <p>For cross-checking (these links open only for people who can access the
+  channel):</p>
+  <ul>
+    <li>The gate question message: Nara in #verify, 11 December 2026, 11:26 PM, beginning "Hi @Raka, I'm Nara, I keep this nest."</li>
+    <li>The pass message: Nara in #verify, 11 December 2026, 11:38 PM, beginning "A Raka who likes a good chat!"</li>
+    <li><a href="https://discord.com/channels/806134080860717066/1570963478863282307/1581173019676778575">The staff handoff note for this verification case in #staff-log</a></li>
+  </ul>
+
+  <p class="foot">Nara: <a href="https://nydjustin.github.io/nara/">nydjustin.github.io/nara</a></p>
+</main>
+</body>
+</html>

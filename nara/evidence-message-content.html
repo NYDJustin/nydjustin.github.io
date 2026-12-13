@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nara: Message Content intent evidence</title>
+<style>
+  body { background:#14101f; color:#ece8f7; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin:0; padding:32px 18px 64px; line-height:1.55; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.45rem; margin: 0 0 6px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  p { margin: 10px 0; }
+  .sub { color:#b9b0d4; margin-top:0; }
+  img.shot { width: 100%; max-width: 430px; display:block; margin: 14px auto; border-radius: 12px; border:1px solid #332a52; }
+  a { color:#a78bfa; word-break: break-all; }
+  li { margin: 6px 0; }
+  .foot { color:#8d84ad; font-size: .9rem; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Message Content intent: evidence</h1>
+  <p class="sub">For the Discord privileged intent review of the app Nara.</p>
+
+  <p>Nara's core feature is free-form conversation: users talk to her in plain
+  messages, with no mention and no command, and she answers in context. The
+  screenshot below shows one such exchange in the #nara-chat channel of her
+  support server, Nara's Nest, on 12 December 2026.</p>
+
+  <p>The user sends two ordinary messages, neither of them mentioning Nara.
+  First: "What is 12 times 9?" Nara answers "108." The user then follows up:
+  "Now divide that by 3." Nara answers "36." The follow-up has no meaning on
+  its own; it only works because Nara reads the content of the plain messages
+  and keeps the conversation in context. This is the behaviour the Message
+  Content intent is needed for.</p>
+
+  <img class="shot" src="evidence/mc-take.jpg" alt="Screenshot of the exchange in #nara-chat: the user asks what 12 times 9 is, Nara answers 108, the user asks her to divide that by 3, and Nara answers 36.">
+
+  <h2>Original messages</h2>
+  <p>For cross-checking, the two original messages (these links open only for
+  people who can access the channel):</p>
+  <ul>
+    <li><a href="https://discord.com/channels/806134080860717066/1570963455693951066/1581484158344106065">First message: "What is 12 times 9?"</a></li>
+    <li><a href="https://discord.com/channels/806134080860717066/1570963455693951066/1581484211314102345">Follow-up message: "Now divide that by 3"</a></li>
+  </ul>
+
+  <p class="foot">Nara: <a href="https://nydjustin.github.io/nara/">nydjustin.github.io/nara</a></p>
+</main>
+</body>
+</html>
